@@ -16,3 +16,12 @@ class PlayerStats:
 
         # return list(sorted_players)
         return sorted_players
+
+    def get_player_nationalities(self):
+        nationalities = set()
+        for player in self.players:
+            if player.nationality in nationalities:
+                continue
+            nationalities.add(player.nationality)
+
+        return sorted(nationalities)
